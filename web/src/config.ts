@@ -1,5 +1,5 @@
-// Dirección del contrato en Testnet. Se completa al desplegar.
-export const CONTRACT_ID = "";
+// Contrato desplegado en Testnet. La página lee y firma contra esta dirección.
+export const CONTRACT_ID = "CA6E2XEDO5O6AZLPLFDI5HRIFY7E3K3FBK3NYY2PORHUR32NVKUGJ5G3";
 
 export const RPC_URL = "https://soroban-testnet.stellar.org";
 export const NETWORK_PASSPHRASE = "Test SDF Network ; September 2015";
