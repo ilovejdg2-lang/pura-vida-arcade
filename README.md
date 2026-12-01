@@ -10,7 +10,7 @@ Este repositorio es de esta tarea. No reutiliza el contrato de la semana pasada.
 
 El juego publicado: pendiente de publicar.
 
-1. Abre el enlace y conecta una wallet en **Testnet**. Freighter u otra compatible sirven. Si la wallet está en Mainnet, la página te lo dice y no juega.
+1. Abre el enlace e instala [Freighter](https://www.freighter.app/) si no lo tienes. Conéctalo en **Testnet**. Si está en Mainnet, la página te lo dice y no juega.
 2. Si la cuenta es nueva, pide XLM de prueba. Sin eso la red no acepta la transacción. El botón de la página abre Friendbot.
 3. Pide las 200 fichas de bienvenida. Se pueden pedir **una sola vez** por dirección.
 4. Elige 5, 10, 25 o 50 fichas.
