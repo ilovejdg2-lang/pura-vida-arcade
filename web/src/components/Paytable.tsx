@@ -12,7 +12,7 @@ const FILAS = [
   ["Par de guarias", "5×", ""],
   ["Par de perezosos", "3×", ""],
   ["Par de volcanes", "2×", ""],
-  ["Par de café, ola o lapa", "devuelve", "la apuesta"],
+  ["Par de café, ola o lapa", "1×", "devuelve la apuesta"],
 ];
 
 export function Paytable() {

@@ -189,6 +189,8 @@ a.primary, a.ghost { display: inline-block; text-decoration: none; }
 }
 
 .pay-row strong, .stat strong { font-weight: 600; }
+.pay-row > span { min-width: 0; }
+.pay-row strong { white-space: nowrap; }
 .odds { color: var(--dim); }
 
 .symbols-mini {
