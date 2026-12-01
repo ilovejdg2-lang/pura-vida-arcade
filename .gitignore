@@ -1,0 +1,18 @@
+# Rust
+/target
+**/target
+
+# Frontend
+web/node_modules
+web/dist
+web/.vite
+web/tsconfig.tsbuildinfo
+
+# Secretos. La direccion publica del contrato si se versiona.
+.env
+*.secret
+identity.json
+
+# Sistema
+.DS_Store
+Thumbs.db
