@@ -39,9 +39,8 @@ pub(crate) fn calcular(a: u32, b: u32, c: u32, apuesta: i128) -> (i128, u32) {
     }
 
     // Café, ola y lapa, uno de cada uno, en cualquier orden.
-    let mut ordenados = [a, b, c];
-    ordenados.sort();
-    if ordenados == [CAFE, OLA, LAPA] {
+    // No uso sort: el target wasm32v1-none no lo trae en arreglos.
+    if es_pura_vida(a, b, c) {
         return (apuesta * 5, COMBO_PURA_VIDA);
     }
 
@@ -67,4 +66,19 @@ pub(crate) fn calcular(a: u32, b: u32, c: u32, apuesta: i128) -> (i128, u32) {
     }
 
     (0, COMBO_NADA)
+}
+
+fn es_pura_vida(a: u32, b: u32, c: u32) -> bool {
+    let mut cafe = false;
+    let mut ola = false;
+    let mut lapa = false;
+    for simbolo in [a, b, c] {
+        match simbolo {
+            CAFE => cafe = true,
+            OLA => ola = true,
+            LAPA => lapa = true,
+            _ => return false,
+        }
+    }
+    cafe && ola && lapa
 }
