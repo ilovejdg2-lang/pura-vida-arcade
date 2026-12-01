@@ -8,7 +8,7 @@ Este repositorio es de esta tarea. No reutiliza el contrato de la semana pasada.
 
 ## Jugar
 
-El juego publicado: pendiente de publicar.
+El juego publicado: se publica en GitHub Pages con este mismo repositorio. El enlace queda en esta sección cuando la página termina de salir.
 
 1. Abre el enlace e instala [Freighter](https://www.freighter.app/) si no lo tienes. Conéctalo en **Testnet**. Si está en Mainnet, la página te lo dice y no juega.
 2. Si la cuenta es nueva, pide XLM de prueba. Sin eso la red no acepta la transacción. El botón de la página abre Friendbot.
@@ -56,7 +56,11 @@ La tabla también está en el contrato: `previsualizar` la consulta sin mover fi
 
 ## Contrato en Testnet
 
-Dirección: pendiente de desplegar.
+Dirección: `CA6E2XEDO5O6AZLPLFDI5HRIFY7E3K3FBK3NYY2PORHUR32NVKUGJ5G3`
+
+[Ver el contrato en Stellar Expert](https://stellar.expert/explorer/testnet/contract/CA6E2XEDO5O6AZLPLFDI5HRIFY7E3K3FBK3NYY2PORHUR32NVKUGJ5G3).
+
+Lo probé en Testnet con la cuenta que desplegó el contrato: `reclamar` entregó 200 fichas y `girar` con apuesta 10 devolvió volcán, café y ola, premio 0 y saldo 190. El evento `GiroHecho` quedó en [esa transacción](https://stellar.expert/explorer/testnet/tx/901a3f6d030f310d8ac5ea49b47549c633d0ef1869a718992006d1d46fe2b499).
 
 - Red: Testnet
 - RPC: `https://soroban-testnet.stellar.org`
