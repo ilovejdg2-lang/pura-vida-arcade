@@ -8,7 +8,7 @@ Este repositorio es de esta tarea. No reutiliza el contrato de la semana pasada.
 
 ## Jugar
 
-El juego publicado: se publica en GitHub Pages con este mismo repositorio. El enlace queda en esta sección cuando la página termina de salir.
+El juego publicado: https://ilovejdg2-lang.github.io/pura-vida-arcade/
 
 1. Abre el enlace e instala [Freighter](https://www.freighter.app/) si no lo tienes. Conéctalo en **Testnet**. Si está en Mainnet, la página te lo dice y no juega.
 2. Si la cuenta es nueva, pide XLM de prueba. Sin eso la red no acepta la transacción. El botón de la página abre Friendbot.
