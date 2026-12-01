@@ -3,7 +3,6 @@ import { conectar, jugar, leerEstado, pedirFichas, textoError } from "./chain";
 import { Machine } from "./components/Machine";
 import { Paytable } from "./components/Paytable";
 import { PlayerCard } from "./components/PlayerCard";
-import { Vidas } from "./components/Vidas";
 import { CONTRACT_ID, EXPLORER_CONTRACT, FRIENDBOT_URL } from "./config";
 import {
   APUESTAS,
@@ -277,8 +276,6 @@ export function App() {
         />
       </main>
 
-      <Vidas />
-
       <footer className="site-footer">
         <p>
           {stats
@@ -286,12 +283,9 @@ export function App() {
             : "La lógica del juego vive en el contrato. Esta página solo la muestra."}
         </p>
         {CONTRACT_ID ? (
-          <p className="contract-line">
-            <code>{CONTRACT_ID}</code>
-            <a href={EXPLORER_CONTRACT(CONTRACT_ID)} target="_blank" rel="noreferrer">
-              Ver en Stellar Expert
-            </a>
-          </p>
+          <a href={EXPLORER_CONTRACT(CONTRACT_ID)} target="_blank" rel="noreferrer">
+            Ver el contrato
+          </a>
         ) : null}
       </footer>
     </div>
