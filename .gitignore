@@ -16,3 +16,4 @@ identity.json
 # Sistema
 .DS_Store
 Thumbs.db
+test_snapshots/
