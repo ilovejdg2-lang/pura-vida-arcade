@@ -199,9 +199,6 @@ export function App() {
           <h1>
             Pura Vida <em>Slots</em>
           </h1>
-          <p className="lede">
-            Tres rodillos, una apuesta y un contrato que decide el premio. Las fichas no son XLM.
-          </p>
         </div>
         <div className="header-actions">
           {direccion ? (

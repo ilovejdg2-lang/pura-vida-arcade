@@ -76,12 +76,6 @@ h1 em {
   color: var(--brass);
 }
 
-.lede {
-  margin-top: 8px;
-  max-width: 46ch;
-  color: var(--muted);
-}
-
 .header-actions {
   display: flex;
   gap: 10px;
