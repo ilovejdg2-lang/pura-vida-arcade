@@ -212,12 +212,14 @@ export function App() {
               </button>
             </>
           ) : (
-            <a className="ghost" href="https://www.freighter.app/" target="_blank" rel="noreferrer">
-              Instalar Freighter
-            </a>
-            <button className="primary" type="button" onClick={() => void onConectar()} disabled={ocupado}>
-              {ocupado ? "Conectando…" : "Conectar Freighter"}
-            </button>
+            <>
+              <a className="ghost" href="https://www.freighter.app/" target="_blank" rel="noreferrer">
+                Instalar Freighter
+              </a>
+              <button className="primary" type="button" onClick={() => void onConectar()} disabled={ocupado}>
+                {ocupado ? "Conectando…" : "Conectar Freighter"}
+              </button>
+            </>
           )}
         </div>
       </header>
