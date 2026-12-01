@@ -21,7 +21,7 @@ export function PlayerCard({ direccion, perfil, reglas, ocupado, onReclamar }: P
       <div className="stat"><span>Giros</span><strong>{perfil.giros}</strong></div>
       <div className="stat"><span>Victorias</span><strong>{perfil.victorias}</strong></div>
       {direccion && !perfil.reclamado ? (
-        <button className="ghost" disabled={ocupado} onClick={onReclamar}>
+        <button className="primary claim" type="button" disabled={ocupado} onClick={onReclamar}>
           Pedir {fichas(reglas.bienvenida)} fichas
         </button>
       ) : null}
