@@ -71,7 +71,11 @@ export function Machine({
           ))}
         </div>
         <p className={`result ${tono}`} role="status">{mensaje}</p>
-        {conectado && reclamado ? (
+        {conectado && reclamado && saldo < 5 ? (
+          <p className="steps">
+            No quedan fichas para la apuesta mínima. Las de bienvenida se piden una sola vez por dirección.
+          </p>
+        ) : conectado && reclamado ? (
           <div className="bets" role="group" aria-label="Apuesta">
             {APUESTAS.map((valor) => (
               <button
