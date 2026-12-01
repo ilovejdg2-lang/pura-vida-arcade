@@ -98,7 +98,7 @@ h1 em {
   background: rgba(255, 255, 255, 0.04);
 }
 
-a.primary { display: inline-block; text-decoration: none; }
+a.primary, a.ghost { display: inline-block; text-decoration: none; }
 
 .primary, .spin {
   background: var(--coral);
