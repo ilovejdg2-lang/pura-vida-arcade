@@ -29,6 +29,10 @@ html, body, #root { min-height: 100%; }
 body { margin: 0; }
 button, a { font: inherit; }
 button { cursor: pointer; }
+:focus-visible {
+  outline: 3px solid var(--brass);
+  outline-offset: 3px;
+}
 p { margin: 0; }
 
 .page {
